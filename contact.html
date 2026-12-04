@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact the ValueStockVault trade office.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Contact us | ValueStockVault</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+<main id="main">
+<div class="band">
+  <div class="wrap">
+    <h1>Contact us</h1>
+    <div class="contact">
+      <div class="card">
+        <h3>Trade office</h3>
+        <p>Email: <a data-co="email" data-mail></a></p>
+        <p>Phone: <a data-co="phone" data-tel></a></p>
+        <p>Hours: <span data-co="hours"></span></p>
+        <p class="mute">We reply to all trade enquiries within one working day.</p>
+        <p><a class="btn" href="apply.html">Apply for a trade account</a></p>
+      </div>
+      <form class="f" id="contactForm" novalidate>
+        <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+        <label>Business name<input name="business" required maxlength="120" autocomplete="organization"></label>
+        <label>Email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+        <label>Phone<input name="phone" type="tel" maxlength="20" pattern="[0-9 +()\-]{7,20}" autocomplete="tel"></label>
+        <label class="full">Subject<select name="subject" required><option value="">Choose…</option><option>Quote request</option><option>Trade account question</option><option>Existing order</option><option>Returns or damage</option><option>Brand / supplier partnership</option><option>Other</option></select></label>
+        <label class="full">Message<textarea name="message" id="cmsg" required maxlength="3000"></textarea></label>
+        <input class="hp" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="full chk"><input type="checkbox" name="consent" required> I agree to ValueStockVault using these details to respond, as described in the <a href="privacy-policy.html">Privacy Policy</a>.</label>
+        <div class="full"><button class="btn" type="submit">Send message</button></div>
+        <div class="msg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</div>
+</main>
+<!-- Header, footer, cookie banner and company details are added by assets/js/layout.js -->
+<script src="assets/js/config.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/forms.js"></script>
+</body>
+</html>
