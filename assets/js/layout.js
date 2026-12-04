@@ -72,12 +72,16 @@
         ${CATS.map(c => `<li><a href="catalogue.html#${c.id}">${esc(c.name)}</a></li>`).join('')}</ul></div>
     </div>
     <div class="legal">
-      <p><strong data-co="legalName"></strong> is registered in England and Wales.
-        Company number: <span data-co="number"></span>.
-        Registered office: <span data-co="address"></span>.
-        VAT registration: <span data-co="vat"></span>.
-        ICO registration: <span data-co="ico"></span>.</p>
-      <p>© <span id="yr"></span> <span data-co="legalName"></span>. All rights reserved. Product names and trademarks belong to their respective owners.</p>
+      <dl class="fdetails">
+        <div><dt>Registered name</dt><dd data-co="legalName"></dd></div>
+        <div><dt>Company number</dt><dd data-co="number"></dd></div>
+        <div class="wide"><dt>Registered office</dt><dd data-co="address"></dd></div>
+        <div><dt>VAT number</dt><dd data-co="vat"></dd></div>
+        <div><dt>ICO registration</dt><dd data-co="ico"></dd></div>
+        <div><dt>Who we supply</dt><dd>Independent retailers, pharmacies, convenience stores, online sellers</dd></div>
+        <div><dt>Coverage</dt><dd>United Kingdom</dd></div>
+      </dl>
+      <p class="copy">© <span id="yr"></span> <span data-co="legalName"></span>. Registered in England and Wales. All rights reserved. Product names and trademarks belong to their respective owners.</p>
     </div>
   </div>
 </footer>
